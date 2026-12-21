@@ -1,6 +1,121 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>John Michael T. Verano | IT Professional</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f3f7f1;--card:#fff;--ink:#14281d;--soft:#47604f;--leaf:#2f6b43;--line:#cddccf;--on:#fff}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0e1a12;--card:#15251a;--ink:#e6f0e7;--soft:#a9c2ae;--leaf:#86c995;--line:#294232;--on:#0e1a12}}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:1rem/1.65 Poppins,system-ui,sans-serif}
+.wrap{max-width:900px;margin:auto;padding:0 1.25rem}
+nav{display:flex;flex-wrap:wrap;gap:1.25rem;padding:1.25rem 0;border-bottom:1px solid var(--line)}
+a{color:var(--leaf);font-weight:600}
+a:focus-visible{outline:3px solid var(--leaf);outline-offset:3px}
+h1,h2,h3{font-family:Poppins,system-ui,sans-serif;line-height:1.15}
+h1{font-size:clamp(2.5rem,8vw,4.5rem);margin-bottom:1rem}
+h2{font-size:1.8rem;margin-bottom:1.5rem}
+h3{font-size:1.2rem}
+header{padding:4rem 0}
+p{max-width:65ch}
+section{padding:3rem 0;border-top:1px solid var(--line)}
+.btn{display:inline-block;margin:1.5rem .75rem 0 0;padding:.7rem 1.3rem;background:var(--leaf);color:var(--on);border-radius:2rem 0 2rem 2rem;text-decoration:none}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:1.5rem 0 1.5rem 0;padding:1.4rem}
+.stem{border-left:3px solid var(--leaf);padding-left:1.5rem}
+article{position:relative;margin-bottom:2.25rem}
+.stem article::before{content:"";position:absolute;left:-2.1rem;top:.25rem;width:16px;height:16px;background:var(--leaf);border-radius:100% 0}
+.meta{color:var(--soft);margin:.25rem 0 .5rem}
+ul{padding-left:1.2rem}
+footer{padding:2rem 0;border-top:1px solid var(--line);color:var(--soft)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Main"><a href="#skills">Skills</a><a href="#work">Experience</a><a href="#projects">Projects</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a></nav>
+
+<header>
+<h1>John Michael T. Verano</h1>
+<p>BS Information Technology graduate, IT Officer and Co-Founder of OneUp Solutions. I keep multi-branch systems, networks and CCTV running, and I build and test web applications.</p>
+<a class="btn" href="#projects">See my projects</a><a class="btn" href="#contact">Contact me</a>
+</header>
+
+<main>
+<section id="skills">
+<h2>Skills</h2>
+<div class="grid">
+<div class="card"><h3>CCTV installation</h3><p>Hikvision IP camera installation and configuration, SADP, iVMS-4200, Hik-Connect, Agent DVR, remote monitoring.</p></div>
+<div class="card"><h3>IT support</h3><p>Hardware and software troubleshooting, Windows 11 deployment, LAN cards, RDP, AnyDesk, printers and copiers, BizBox HIS.</p></div>
+<div class="card"><h3>Network and systems</h3><p>Active Directory, Windows Server, GPO, MikroTik, Tailscale VPN, Cisco Packet Tracer, SQL Server.</p></div>
+<div class="card"><h3>JavaScript</h3><p>JavaScript, jQuery, AJAX, Angular and Google Apps Script, with HTML and CSS.</p></div>
+<div class="card"><h3>Laravel and backend</h3><p>PHP (Laravel) CRUD and debugging, MySQL, Google Sheets API and WordPress REST API.</p></div>
+<div class="card"><h3>UI/UX design</h3><p>Eco-friendly, responsive interfaces: lightweight pages, efficient type, calm colors and dark mode support.</p></div>
+<div class="card"><h3>QA and documentation</h3><p>Functional, regression and UAT testing, defect tracking with Taiga, ERD, DFD, PFD and flowcharts.</p></div>
+</div>
+</section>
+
+<section id="work">
+<h2>Experience</h2>
+<div class="stem">
+<article><h3>IT Officer, Best Diagnostic Corporation</h3><p class="meta">May 2026 to present</p>
+<ul><li>IT support across multiple branches.</li><li>CCTV setup and maintenance across five branches.</li><li>Database and network fixes for diagnostic equipment.</li><li>User access, backup and recovery.</li></ul></article>
+<article><h3>IT QA Tester, VPD Business Solution Inc.</h3><p class="meta">2025 to 2026</p><p>Manual testing and defect tracking, plus Laravel fixes and API data sync.</p></article>
+<article><h3>Technical Support Intern, Department of Agrarian Reform</h3><p class="meta">2025</p><p>Hardware, network and office equipment support.</p></article>
+<article><h3>Junior Web Developer Intern, Hytech Power Inc.</h3><p class="meta">2024</p><p>Built a responsive Angular website for power industry applications.</p></article>
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="grid">
+<div class="card"><h3>DiagnosticCare</h3><p class="meta">OneUp Solutions, Co-Founder and full-stack developer</p><p>Diagnostic system with patient registration, e-commerce for medicines and checkups, analytics, role-based access and activity logs.</p><p><a href="https://diagnostic.oneupsolutions.io/" target="_blank" rel="noopener">Visit DiagnosticCare</a></p></div>
+<div class="card"><h3>OneUp Solutions website</h3><p class="meta">oneupsolutions.io</p><p>Company website. UI/UX design is not yet started.</p></div>
+<div class="card"><h3>FloodPing</h3><p class="meta">Capstone, Quezon City University</p><p>IoT flood forecasting, real-time monitoring and early warning for Barangay Bagbag.</p></div>
+<div class="card"><h3>HELMA Finance Network</h3><p class="meta">Network simulation</p><p>GRE and IPSec VPN, Zone-Based Firewall, NAT and ACLs in Cisco Packet Tracer.</p></div>
+<div class="card"><h3>Active Directory home lab</h3><p class="meta">Windows Server 2022</p><p>Domain controller, OUs, GPOs and client domain join in VirtualBox.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Education</h2>
+<p><strong>Graduate, BS Information Technology</strong><br>Quezon City University, 2021 to 2025</p>
+</section>
+
+<section id="certificates">
+<h2>Certificates</h2>
+<ul>
+<li>IT Fundamentals, IBM SkillsBuild (2026)</li>
+<li>Data Analytics Essentials, Cisco Networking Academy (2024)</li>
+<li>Web Development 101: Front End (2024)</li>
+<li>Basic GitHub Processes, FWD Community Day (2023)</li>
+<li>Fortinet Certified Fundamentals in Cybersecurity (2021 to 2024)</li>
+</ul>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p><a href="mailto:veranojohnmichael0901@gmail.com">veranojohnmichael0901@gmail.com</a></p>
+<p><a href="tel:+639106671470">+63 910 667 1470</a></p>
+<p>Commonwealth, Quezon City, Philippines</p>
+</section>
+</main>
+
+<footer>© 2026 John Michael T. Verano. A lightweight page: no images or animations.</footer>
+</div>
+</body>
+</html>
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>John Michael T. Verano — IT Portfolio</title>
@@ -1158,4 +1273,4 @@
   });
 </script>
 </body>
-</html>
+</html> -->
